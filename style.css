@@ -204,3 +204,6 @@ footer{
     opacity: 1;
     transform: translateY(0);
 }
+.nav_link a.active {
+    color: #60a5fa;
+}
